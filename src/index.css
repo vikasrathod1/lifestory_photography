@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}body{@apply bg-bone text-ink font-sans antialiased overflow-x-hidden}
+.btn{@apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm tracking-wide border border-current transition-colors duration-300}
+.btn-solid{@apply bg-ink text-bone border-ink hover:bg-transparent hover:text-ink}
+.btn-light{@apply bg-bone text-ink border-bone hover:bg-transparent hover:text-bone}
+.btn-line:hover{@apply bg-ink text-bone}
+.zoom img{@apply transition-transform duration-700 ease-out}.zoom:hover img{transform:scale(1.06)}
+:focus-visible{outline:2px solid #b08d57;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
